@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Pulse | Performance & Wellness</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-zinc-950 text-white font-body overflow-x-hidden">
+
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-4">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="text-3xl font-display font-black tracking-tighter italic">
+                IRON<span class="text-brand">PULSE</span>
+            </a>
+
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#home" class="nav-link text-sm font-bold uppercase hover:text-brand transition">Início</a>
+                <a href="#modalidades" class="nav-link text-sm font-bold uppercase hover:text-brand transition">Modalidades</a>
+                <a href="#horarios" class="nav-link text-sm font-bold uppercase hover:text-brand transition">Horários</a>
+                <a href="#planos" class="nav-link text-sm font-bold uppercase hover:text-brand transition">Planos</a>
+                <a href="#imc" class="nav-link text-sm font-bold uppercase hover:text-brand transition">Calculadora</a>
+                <a href="#contato" class="bg-brand text-black px-6 py-2 rounded-full font-bold uppercase text-sm hover:bg-yellow-500 transition transform hover:scale-105 shadow-lg shadow-yellow-500/20">
+                    Matricule-se
+                </a>
+            </nav>
+
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <i data-lucide="menu" class="w-8 h-8"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-zinc-900 border-t border-zinc-800 p-6 flex-col space-y-4 shadow-2xl">
+            <a href="#home" class="block text-lg font-bold hover:text-brand">Início</a>
+            <a href="#modalidades" class="block text-lg font-bold hover:text-brand">Modalidades</a>
+            <a href="#horarios" class="block text-lg font-bold hover:text-brand">Horários</a>
+            <a href="#planos" class="block text-lg font-bold hover:text-brand">Planos</a>
+            <a href="#contato" class="block text-brand font-bold">Matricule-se Agora</a>
+        </div>
+    </header>
+
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1920')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/80 to-transparent"></div>
+        
+        <div class="relative z-10 max-w-5xl px-6 text-center mt-20">
+            <span class="inline-block py-1 px-3 border border-brand/50 rounded-full text-brand text-xs font-bold tracking-widest uppercase mb-6 animate-fade-in-up">
+                Renomada & Premium
+            </span>
+            <h1 class="text-5xl md:text-8xl font-display font-black leading-tight mb-6 animate-fade-in-up delay-100">
+                O SEU CORPO <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand to-yellow-200">UMA MÁQUINA</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-zinc-300 font-light mb-10 max-w-2xl mx-auto animate-fade-in-up delay-200">
+                Estrutura de elite, profissionais premiados e metodologia focada em resultados reais.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center animate-fade-in-up delay-300">
+                <a href="#planos" class="bg-brand text-black px-10 py-4 rounded-full font-black uppercase tracking-wide hover:bg-yellow-500 transition shadow-[0_0_20px_rgba(234,179,8,0.4)]">
+                    Começar Agora
+                </a>
+                <a href="#modalidades" class="border border-zinc-700 hover:border-white bg-zinc-900/50 backdrop-blur-sm px-10 py-4 rounded-full font-bold uppercase tracking-wide transition">
+                    Conhecer Studio
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <i data-lucide="chevron-down" class="w-8 h-8 text-zinc-500"></i>
+        </div>
+    </section>
+
+    <section class="border-y border-zinc-800 bg-zinc-900/50 backdrop-blur-sm relative z-20">
+        <div class="max-w-7xl mx-auto px-6 py-8 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <h3 class="text-3xl font-display font-black text-white">12+</h3>
+                <p class="text-xs text-zinc-500 uppercase tracking-widest">Anos de História</p>
+            </div>
+            <div>
+                <h3 class="text-3xl font-display font-black text-white">5k+</h3>
+                <p class="text-xs text-zinc-500 uppercase tracking-widest">Alunos Ativos</p>
+            </div>
+            <div>
+                <h3 class="text-3xl font-display font-black text-white">1.500m²</h3>
+                <p class="text-xs text-zinc-500 uppercase tracking-widest">Área Climatizada</p>
+            </div>
+            <div>
+                <h3 class="text-3xl font-display font-black text-white">24h</h3>
+                <p class="text-xs text-zinc-500 uppercase tracking-widest">Estacionamento</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="modalidades" class="py-24 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-brand font-bold tracking-widest uppercase mb-2">Treine com os Melhores</h2>
+                    <h3 class="text-4xl md:text-5xl font-display font-black text-white">MODALIDADES</h3>
+                </div>
+                <p class="text-zinc-400 max-w-md mt-4 md:mt-0 text-right">
+                    Clique nos cards para ver detalhes, benefícios e horários específicos.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div onclick="openModal('musculacao')" class="group relative h-[400px] overflow-hidden rounded-2xl cursor-pointer ring-offset-2 ring-offset-zinc-950 hover:ring-2 hover:ring-brand transition-all">
+                    <img src="https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=800" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-8 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <i data-lucide="dumbbell" class="text-brand w-10 h-10 mb-4"></i>
+                        <h4 class="text-2xl font-bold uppercase mb-2">Musculação</h4>
+                        <div class="flex items-center text-brand font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                            VER DETALHES <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div onclick="openModal('cross')" class="group relative h-[400px] overflow-hidden rounded-2xl cursor-pointer ring-offset-2 ring-offset-zinc-950 hover:ring-2 hover:ring-brand transition-all">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=800" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-8 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <i data-lucide="activity" class="text-brand w-10 h-10 mb-4"></i>
+                        <h4 class="text-2xl font-bold uppercase mb-2">Cross Training</h4>
+                        <div class="flex items-center text-brand font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                            VER DETALHES <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div onclick="openModal('fitdance')" class="group relative h-[400px] overflow-hidden rounded-2xl cursor-pointer ring-offset-2 ring-offset-zinc-950 hover:ring-2 hover:ring-brand transition-all">
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=800" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-8 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <i data-lucide="music" class="text-brand w-10 h-10 mb-4"></i>
+                        <h4 class="text-2xl font-bold uppercase mb-2">FitDance & Pilates</h4>
+                        <div class="flex items-center text-brand font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                            VER DETALHES <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="imc" class="py-20 bg-zinc-900 border-y border-zinc-800">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-zinc-950 rounded-3xl p-8 md:p-12 border border-zinc-800 shadow-2xl flex flex-col md:flex-row gap-12 items-center">
+                <div class="flex-1">
+                    <h3 class="text-3xl font-display font-black text-white mb-4">CALCULE SEU <span class="text-brand">IMC</span></h3>
+                    <p class="text-zinc-400 mb-6">Descubra seu Índice de Massa Corporal agora mesmo. Esta é uma métrica inicial para montarmos seu treino.</p>
+                    
+                    <form id="imc-form" class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs uppercase font-bold text-zinc-500 mb-2">Peso (kg)</label>
+                                <input type="number" id="weight" placeholder="Ex: 75" class="w-full bg-zinc-900 border border-zinc-700 text-white rounded-lg p-3 focus:outline-none focus:border-brand transition">
+                            </div>
+                            <div>
+                                <label class="block text-xs uppercase font-bold text-zinc-500 mb-2">Altura (cm)</label>
+                                <input type="number" id="height" placeholder="Ex: 175" class="w-full bg-zinc-900 border border-zinc-700 text-white rounded-lg p-3 focus:outline-none focus:border-brand transition">
+                            </div>
+                        </div>
+                        <button type="submit" class="w-full bg-white text-black font-bold uppercase py-3 rounded-lg hover:bg-zinc-200 transition">Calcular Agora</button>
+                    </form>
+                </div>
+                
+                <div class="flex-1 w-full bg-zinc-900 rounded-xl p-6 text-center border border-zinc-800">
+                    <p class="text-sm text-zinc-500 uppercase font-bold mb-2">Seu Resultado</p>
+                    <div id="result-value" class="text-5xl font-black text-brand mb-2">--.--</div>
+                    <div id="result-text" class="text-white font-medium">Preencha os dados</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="horarios" class="py-24 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-display font-black mb-12">HORÁRIOS DE <span class="text-brand">AULAS</span></h2>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="text-zinc-500 text-sm uppercase border-b border-zinc-800">
+                            <th class="p-4">Horário</th>
+                            <th class="p-4">Segunda</th>
+                            <th class="p-4">Terça</th>
+                            <th class="p-4">Quarta</th>
+                            <th class="p-4">Quinta</th>
+                            <th class="p-4">Sexta</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-zinc-300">
+                        <tr class="border-b border-zinc-800 hover:bg-zinc-900 transition">
+                            <td class="p-4 font-bold text-brand">07:00</td>
+                            <td class="p-4">Spinning</td>
+                            <td class="p-4">Cross Training</td>
+                            <td class="p-4">Spinning</td>
+                            <td class="p-4">Cross Training</td>
+                            <td class="p-4">Yoga</td>
+                        </tr>
+                        <tr class="border-b border-zinc-800 hover:bg-zinc-900 transition">
+                            <td class="p-4 font-bold text-brand">18:00</td>
+                            <td class="p-4">FitDance</td>
+                            <td class="p-4">Muay Thai</td>
+                            <td class="p-4">FitDance</td>
+                            <td class="p-4">Muay Thai</td>
+                            <td class="p-4">Zumba</td>
+                        </tr>
+                        <tr class="border-b border-zinc-800 hover:bg-zinc-900 transition">
+                            <td class="p-4 font-bold text-brand">19:30</td>
+                            <td class="p-4">Cross Training</td>
+                            <td class="p-4">Jiu Jitsu</td>
+                            <td class="p-4">Cross Training</td>
+                            <td class="p-4">Jiu Jitsu</td>
+                            <td class="p-4">Happy Hour</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="planos" class="py-24 bg-zinc-900 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-display font-black text-center mb-16">INVESTIMENTO</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-zinc-950 p-8 rounded-3xl border border-zinc-800 hover:border-zinc-600 transition duration-300">
+                    <h3 class="text-xl font-bold text-white mb-2">Mensal</h3>
+                    <p class="text-zinc-500 text-sm mb-6">Flexibilidade total</p>
+                    <div class="text-3xl font-black text-white mb-6">R$ 149<span class="text-lg font-normal text-zinc-500">,90</span></div>
+                    <ul class="space-y-4 text-zinc-400 mb-8 text-sm">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> Acesso Musculação</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> Sem taxa de adesão</li>
+                        <li class="flex items-center opacity-50"><i data-lucide="x" class="w-4 h-4 mr-2"></i> Aulas Coletivas</li>
+                    </ul>
+                    <button class="w-full border border-zinc-700 text-white font-bold py-3 rounded-xl hover:bg-white hover:text-black transition">Escolher</button>
+                </div>
+
+                <div class="bg-zinc-900 p-8 rounded-3xl border-2 border-brand relative transform md:-translate-y-4 shadow-2xl shadow-brand/10">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand text-black text-xs font-black uppercase px-4 py-1 rounded-full">Recomendado</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Anual VIP</h3>
+                    <p class="text-zinc-400 text-sm mb-6">Compromisso com resultado</p>
+                    <div class="text-4xl font-black text-white mb-6">R$ 99<span class="text-lg font-normal text-zinc-500">,90</span></div>
+                    <ul class="space-y-4 text-zinc-300 mb-8 text-sm">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand"></i> Acesso Total Ilimitado</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand"></i> Todas Aulas Coletivas</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand"></i> Avaliação Física Grátis</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-brand"></i> Direito a levar 1 amigo/mês</li>
+                    </ul>
+                    <button class="w-full bg-brand text-black font-bold py-4 rounded-xl hover:bg-yellow-500 transition shadow-lg">QUERO SER VIP</button>
+                </div>
+
+                <div class="bg-zinc-950 p-8 rounded-3xl border border-zinc-800 hover:border-zinc-600 transition duration-300">
+                    <h3 class="text-xl font-bold text-white mb-2">Semestral</h3>
+                    <p class="text-zinc-500 text-sm mb-6">Equilíbrio ideal</p>
+                    <div class="text-3xl font-black text-white mb-6">R$ 119<span class="text-lg font-normal text-zinc-500">,90</span></div>
+                    <ul class="space-y-4 text-zinc-400 mb-8 text-sm">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> Acesso Total</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> Aulas Coletivas</li>
+                        <li class="flex items-center opacity-50"><i data-lucide="x" class="w-4 h-4 mr-2"></i> Direito a levar amigo</li>
+                    </ul>
+                    <button class="w-full border border-zinc-700 text-white font-bold py-3 rounded-xl hover:bg-white hover:text-black transition">Escolher</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="fale-conosco" class="py-20 bg-zinc-900 border-t border-zinc-800">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-4xl font-display font-black text-white mb-6">FALE <span class="text-brand">CONOSCO</span></h2>
+                <p class="text-zinc-400 mb-8">
+                    Tem dúvidas sobre planos, horários ou quer agendar uma visita guiada? 
+                    Preencha o formulário e nossa equipe entrará em contato em até 24h.
+                </p>
+                
+                <div class="space-y-6">
+                    <div class="flex items-center bg-zinc-950 p-4 rounded-xl border border-zinc-800">
+                        <div class="w-12 h-12 bg-brand/10 flex items-center justify-center rounded-full mr-4 text-brand">
+                            <i data-lucide="phone-call" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-zinc-500 uppercase font-bold">Ligue Agora</p>
+                            <p class="text-white font-bold text-lg">(11) 99999-8888</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center bg-zinc-950 p-4 rounded-xl border border-zinc-800">
+                        <div class="w-12 h-12 bg-brand/10 flex items-center justify-center rounded-full mr-4 text-brand">
+                            <i data-lucide="mail" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-zinc-500 uppercase font-bold">Email</p>
+                            <p class="text-white font-bold text-lg">contato@ironpulse.com.br</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="bg-zinc-950 p-8 rounded-3xl border border-zinc-800 shadow-xl">
+                <div class="space-y-4">
+                    <div>
+                        <label class="text-sm font-bold text-zinc-400 uppercase">Nome Completo</label>
+                        <input type="text" class="w-full bg-zinc-900 border border-zinc-800 rounded-lg p-3 text-white focus:border-brand focus:outline-none mt-1 transition">
+                    </div>
+                    <div>
+                        <label class="text-sm font-bold text-zinc-400 uppercase">Email</label>
+                        <input type="email" class="w-full bg-zinc-900 border border-zinc-800 rounded-lg p-3 text-white focus:border-brand focus:outline-none mt-1 transition">
+                    </div>
+                    <div>
+                        <label class="text-sm font-bold text-zinc-400 uppercase">Assunto</label>
+                        <select class="w-full bg-zinc-900 border border-zinc-800 rounded-lg p-3 text-white focus:border-brand focus:outline-none mt-1 transition">
+                            <option>Matrícula</option>
+                            <option>Aula Experimental</option>
+                            <option>Corporativo</option>
+                            <option>Outros</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="text-sm font-bold text-zinc-400 uppercase">Mensagem</label>
+                        <textarea rows="4" class="w-full bg-zinc-900 border border-zinc-800 rounded-lg p-3 text-white focus:border-brand focus:outline-none mt-1 transition"></textarea>
+                    </div>
+                    <button class="w-full bg-white text-black font-bold uppercase py-4 rounded-lg hover:bg-brand transition transform hover:-translate-y-1">
+                        Enviar Mensagem
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contato" class="bg-black pt-16 border-t border-zinc-900">
+        <div class="max-w-7xl mx-auto px-6 mb-12">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-12">
+                <div class="lg:col-span-1">
+                    <a href="#" class="text-2xl font-display font-black tracking-tighter italic text-white block mb-6">
+                        IRON<span class="text-brand">PULSE</span>
+                    </a>
+                    <p class="text-zinc-500 text-sm mb-6">
+                        Mais que uma academia, um centro de treinamento focado na sua evolução constante.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#" class="w-8 h-8 bg-zinc-900 rounded-full flex items-center justify-center hover:bg-brand hover:text-black transition text-zinc-400"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                        <a href="#" class="w-8 h-8 bg-zinc-900 rounded-full flex items-center justify-center hover:bg-brand hover:text-black transition text-zinc-400"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-wider">Navegação</h4>
+                    <ul class="space-y-3 text-zinc-400 text-sm">
+                        <li><a href="#home" class="hover:text-brand transition">Início</a></li>
+                        <li><a href="#modalidades" class="hover:text-brand transition">Modalidades</a></li>
+                        <li><a href="#planos" class="hover:text-brand transition">Planos</a></li>
+                        <li><a href="#" class="hover:text-brand transition">Área do Aluno</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-1">
+                    <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-wider">Localização</h4>
+                    <p class="text-zinc-400 text-sm mb-4">Av. das Nações Unidas, 1500<br>Jardim América - SP</p>
+                    <div class="w-full h-32 bg-zinc-800 rounded-lg overflow-hidden relative group border border-zinc-800">
+                        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=400" class="w-full h-full object-cover opacity-60">
+                        <a href="#" class="absolute inset-0 flex items-center justify-center bg-black/30 hover:bg-black/10 transition">
+                            <span class="text-xs bg-brand text-black font-bold px-3 py-1 rounded-full shadow-lg">Abrir Mapa</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-wider">Formas de Pagamento</h4>
+                    <div class="grid grid-cols-3 gap-2 mb-4">
+                        <div class="bg-zinc-900 h-10 rounded flex items-center justify-center border border-zinc-800 text-xs text-zinc-400 font-bold">PIX</div>
+                        <div class="bg-zinc-900 h-10 rounded flex items-center justify-center border border-zinc-800 text-xs text-zinc-400 font-bold">VISA</div>
+                        <div class="bg-zinc-900 h-10 rounded flex items-center justify-center border border-zinc-800 text-xs text-zinc-400 font-bold">MASTER</div>
+                        <div class="bg-zinc-900 h-10 rounded flex items-center justify-center border border-zinc-800 text-xs text-zinc-400 font-bold">ELO</div>
+                        <div class="bg-zinc-900 h-10 rounded flex items-center justify-center border border-zinc-800 text-xs text-zinc-400 font-bold">AMEX</div>
+                        <div class="bg-zinc-900 h-10 rounded flex items-center justify-center border border-zinc-800 text-xs text-zinc-400 font-bold">DINHEIRO</div>
+                    </div>
+                    <p class="text-xs text-zinc-500">Aceitamos cartões de crédito recorrente (não ocupa o limite).</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bg-zinc-950 py-6 text-center border-t border-zinc-900 text-zinc-600 text-xs">
+            &copy; 2024 Iron Pulse Academia. Desenvolvido com performance.
+        </div>
+    </footer>
+
+    <div id="modal-overlay" class="fixed inset-0 z-[60] hidden bg-black/80 backdrop-blur-sm items-center justify-center p-4 opacity-0 transition-opacity duration-300">
+        <div id="modal-content" class="bg-zinc-900 w-full max-w-4xl rounded-3xl overflow-hidden border border-zinc-700 shadow-2xl transform scale-95 transition-transform duration-300 flex flex-col md:flex-row relative">
+            
+            <button onclick="closeModal()" class="absolute top-4 right-4 z-10 bg-black/50 hover:bg-white hover:text-black text-white p-2 rounded-full transition">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+
+            <div class="w-full md:w-2/5 h-64 md:h-auto relative">
+                <img id="modal-img" src="" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 bg-brand/10 mix-blend-overlay"></div>
+            </div>
+
+            <div class="w-full md:w-3/5 p-8 md:p-12 bg-zinc-900">
+                <h3 id="modal-title" class="text-4xl font-display font-black text-white mb-4 uppercase">TITULO</h3>
+                <p id="modal-desc" class="text-zinc-400 mb-6 leading-relaxed">Descrição da modalidade.</p>
+                
+                <h4 class="text-brand font-bold uppercase text-sm mb-3">Benefícios Principais:</h4>
+                <ul id="modal-benefits" class="space-y-2 mb-8 text-zinc-300 text-sm">
+                    </ul>
+
+                <div class="flex items-center justify-between border-t border-zinc-800 pt-6">
+                    <div>
+                        <span class="block text-xs text-zinc-500 uppercase font-bold">Intensidade</span>
+                        <div id="modal-intensity" class="flex gap-1 mt-1 text-brand">
+                            </div>
+                    </div>
+                    <a href="#fale-conosco" onclick="closeModal()" class="bg-white text-black px-6 py-3 rounded-lg font-bold uppercase text-sm hover:bg-brand transition">
+                        Agendar Aula
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
